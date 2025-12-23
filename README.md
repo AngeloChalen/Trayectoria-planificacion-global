@@ -47,17 +47,6 @@ pip install -r requirements.txt
 
 ```bash
 cd f1tenth
-python3 f1tenth_map.py
+python3 rrt_trayectoria.py
 ```
 
-Es importante que dentro de la carpeta se encuentre el archivo `.png` y `.yaml` para poder realizar correctamente el calculo del camino.
-
-## Resultados
-Se genera un archivo astar_path_real.csv con el camino óptimo en coordenadas del mundo real:
-
-```bash
-x,y
--1.73,2.12
--1.67,2.06
-...
-```
